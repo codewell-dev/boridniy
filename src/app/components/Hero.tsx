@@ -65,8 +65,14 @@ export default function Hero() {
       </div>
 
       {/* Stats strip */}
-      <div className="absolute bottom-0 left-0 right-0 z-10 grid grid-cols-3 divide-x"
-        style={{ background: 'rgba(8,8,8,0.72)', backdropFilter: 'blur(8px)', borderTop: '1px solid rgba(255,255,255,0.06)', divideColor: 'rgba(255,255,255,0.06)' }}>
+<div
+  className="absolute bottom-0 left-0 right-0 z-10 grid grid-cols-3 divide-x"
+  style={{
+    background: 'rgba(8,8,8,0.72)',
+    backdropFilter: 'blur(8px)',
+    borderTop: '1px solid rgba(255,255,255,0.06)',
+  }}
+>
         {[['99%','Задоволених клієнтів'], ['5+', 'Років досвіду'], ['24/7','Без вихідних']].map(([v, l]) => (
           <div key={l} className="text-center py-5 px-4">
             <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.8rem', fontWeight: 700, color: 'var(--gold)', lineHeight: 1 }}>{v}</div>
